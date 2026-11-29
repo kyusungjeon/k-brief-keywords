@@ -2,7 +2,7 @@
   "naver": {
     "ok": true,
     "message": "ok",
-    "run_at_kst": "2026-11-23T02:14:09+09:00",
+    "run_at_kst": "2026-11-30T02:58:27+09:00",
     "seeds": 38,
     "seeds_failed": [],
     "rows": 6558,
@@ -11,11 +11,11 @@
   "gsc": {
     "ok": true,
     "message": "ok",
-    "run_at_kst": "2026-11-23T02:14:11+09:00",
+    "run_at_kst": "2026-11-30T02:58:29+09:00",
     "site": "sc-domain:k-brief.com",
-    "period": "2026-10-24~2026-11-20",
-    "queries": 14,
-    "impressions": 22,
+    "period": "2026-10-31~2026-11-27",
+    "queries": 15,
+    "impressions": 29,
     "clicks": 0
   }
 }
