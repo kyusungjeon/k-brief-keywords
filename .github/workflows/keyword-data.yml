@@ -2,7 +2,7 @@ name: keyword-data
 
 on:
   schedule:
-    - cron: "17 9 * * 0"   # 매주 일요일 18:17 KST (키워드 매니저 19:37 실행 전)
+    - cron: "17 0 * * 0"   # 매주 일요일 09:17 KST. GitHub 예약 실행이 수 시간 밀려도 키워드 매니저(19:37) 전에 끝나도록 여유를 둠
   workflow_dispatch:        # Actions 탭에서 수동 실행
 
 permissions:
